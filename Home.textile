@@ -8,7 +8,7 @@ Topic                           Topic Name                    Variable          
 3 current latitude                C_LAT                          c_lat             Lock
 4 Current longitude               C_LON                          c_lon             Lock
 5 Radius                          RAD                            rad               Server
-6 Radius feedback                 RAD_F                          rad_f             Lock
+6 Radius feedback                 RAD_FEED                       rad_feed          Lock
 7 Fix latitude  feedback          F_LAT_FEED                     f_lat_feed        Lock
 8 Fix longitude feedback          F_LON_FEED                     f_lon_feed        Lock
 9 Latch Stutus                    STATUS                         status            Lock
