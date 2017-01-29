@@ -12,7 +12,7 @@ Topic                           Topic Name                    Variable          
 7 Fix latitude  feedback          F_LAT_FEED                     f_lat_feed        Lock
 8 Fix longitude feedback          F_LON_FEED                     f_lon_feed        Lock
 9 Latch Stutus                    STATUS                         status            Lock
-
+10 current euclidean distance     C_RAD                          c_rad             Lock
 
 </code></pre>0 
   
