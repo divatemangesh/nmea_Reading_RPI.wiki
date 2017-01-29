@@ -1,9 +1,9 @@
 Welcome to the nmea_Reading_RPI wiki!
 Author Mangesh Divate
    ## Variables used in mqtt
-0 Topic                           Topic Name                    Variable           Published by
-1 Fix latitude                    F_LAT                          f_lat             Server
-2 Fix longitude                   F_LON                          f_lon             Server
+*0 Topic                           Topic Name                    Variable           Published by
+*1 Fix latitude                    F_LAT                          f_lat             Server
+*2 Fix longitude                   F_LON                          f_lon             Server
 3 current latitude                C_LAT                          c_lat             Lock
 4 Current longitude               C_LON                          c_lon             Lock
 5 Radius                          RAD                            rad               Server
